@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "03eb0139808033aa151a9abb56476846",
+    "content-hash": "d5e9b7c414a181455322b08d0733d25e",
     "packages": [
         {
             "name": "composer/semver",
@@ -83,6 +83,74 @@
             ],
             "time": "2026-10-29T09:13:34+00:00",
             "published-time": "2026-10-29T09:14:11+00:00"
+        },
+        {
+            "name": "david-grosskost/suitecrm-ext-custom-theme",
+            "version": "v0.3.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/david-grosskost/suitecrm-ext-custom-theme",
+                "reference": "ef848cfca6294b215bf7300231d97dadc29ac081"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/david-grosskost/suitecrm-ext-custom-theme/zipball/ef848cfca6294b215bf7300231d97dadc29ac081",
+                "reference": "ef848cfca6294b215bf7300231d97dadc29ac081",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.4"
+            },
+            "require-dev": {
+                "david-grosskost/suitecrm-devkit": "^0.30"
+            },
+            "type": "suitecrm-extension",
+            "autoload-dev": {
+                "psr-4": {
+                    "SuiteCrmExt\\CustomTheme\\": "legacy/include/custom-theme/",
+                    "SuiteCrmExt\\CustomTheme\\Tests\\": "tests/"
+                }
+            },
+            "license": [
+                "proprietary"
+            ],
+            "description": "Rail vertical et couleurs de l'entreprise pour SuiteCRM 8.",
+            "time": "2026-11-27T10:00:49+00:00"
+        },
+        {
+            "name": "david-grosskost/suitecrm-ext-upstream-fixes",
+            "version": "v0.2.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/david-grosskost/suitecrm-ext-upstream-fixes",
+                "reference": "5563bacf0e1bd7a2d4a0c88e49d114c62ccb9fca"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/david-grosskost/suitecrm-ext-upstream-fixes/zipball/5563bacf0e1bd7a2d4a0c88e49d114c62ccb9fca",
+                "reference": "5563bacf0e1bd7a2d4a0c88e49d114c62ccb9fca",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.4"
+            },
+            "require-dev": {
+                "david-grosskost/suitecrm-devkit": "^0.26"
+            },
+            "type": "suitecrm-extension",
+            "autoload-dev": {
+                "classmap": [
+                    "legacy/include/"
+                ],
+                "psr-4": {
+                    "SuiteCrmExt\\UpstreamFixes\\Tests\\": "tests/"
+                }
+            },
+            "license": [
+                "proprietary"
+            ],
+            "description": "Correctifs de bugs de SuiteCRM, en attendant leur correction dans SuiteCRM.",
+            "time": "2026-11-16T20:28:10+00:00"
         }
     ],
     "packages-dev": [
@@ -438,16 +506,16 @@
         },
         {
             "name": "fidry/cpu-core-counter",
-            "version": "1.4.1",
+            "version": "1.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/theofidry/cpu-core-counter.git",
-                "reference": "d384a7d0d6e67aa497327260ca95023e92dc2032"
+                "reference": "89ae8704b52a5a762789503878ed632fc172b3cc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/theofidry/cpu-core-counter/zipball/d384a7d0d6e67aa497327260ca95023e92dc2032",
-                "reference": "d384a7d0d6e67aa497327260ca95023e92dc2032",
+                "url": "https://api.github.com/repos/theofidry/cpu-core-counter/zipball/89ae8704b52a5a762789503878ed632fc172b3cc",
+                "reference": "89ae8704b52a5a762789503878ed632fc172b3cc",
                 "shasum": ""
             },
             "require": {
@@ -488,7 +556,7 @@
             ],
             "support": {
                 "issues": "https://github.com/theofidry/cpu-core-counter/issues",
-                "source": "https://github.com/theofidry/cpu-core-counter/tree/1.4.1"
+                "source": "https://github.com/theofidry/cpu-core-counter/tree/1.5.0"
             },
             "funding": [
                 {
@@ -496,8 +564,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-09-29T22:11:39+00:00",
-            "published-time": "2026-09-29T22:12:43+00:00"
+            "time": "2026-12-02T09:50:32+00:00",
+            "published-time": "2026-12-02T09:53:45+00:00"
         },
         {
             "name": "friendsofphp/php-cs-fixer",

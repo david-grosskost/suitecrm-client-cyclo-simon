@@ -1,7 +1,11 @@
-# SuiteCRM d'un client — modèle
+# SuiteCRM de Cyclo Simon
 
-Modèle des dépôts `suitecrm-client-<client>` : la prod SuiteCRM d'un client, née de sa démo
-au passage en prod (étape 3 du cycle de vie d'un projet client).
+La prod SuiteCRM de **Cyclo Simon** (vente, réparation et conseil vélo), née de sa démo
+`demo-cyclo-simon` : https://cyclo-simon.david-grosskost.fr, sur le VPS Hostinger.
+Extensions : `custom-theme`, `upstream-fixes`.
+
+Créé depuis [suitecrm-client-template](https://github.com/david-grosskost/suitecrm-client-template),
+dont la suite de cette page reprend la description.
 
 Un dépôt client est **léger** :
 
