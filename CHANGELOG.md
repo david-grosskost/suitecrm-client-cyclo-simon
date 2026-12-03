@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.0](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/compare/v0.3.0...v0.4.0) (2026-12-03)
+
+
+### Features
+
+* lot 1, French company fields and their validation ([#11](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/issues/11)) ([e4da95a](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/commit/e4da95aeefcc204af71c63d28f77c1fe52c3261b))
+
 ## [0.3.0](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/compare/v0.2.2...v0.3.0) (2026-12-03)
 
 
