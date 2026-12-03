@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/compare/v0.2.1...v0.2.2) (2026-12-03)
+
+
+### Bug Fixes
+
+* custom-theme 0.3.2, no reload loop on the login page ([#7](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/issues/7)) ([3b175da](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/commit/3b175dad80347ba04dedc7b352d13a1da9f96796))
+
 ## [0.2.1](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/compare/v0.2.0...v0.2.1) (2026-12-02)
 
 
