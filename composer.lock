@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "73628b3c60b7a57ef1846d562dce117b",
+    "content-hash": "4fda7f3a370c57e64ee9607483f9ee7f",
     "packages": [
         {
             "name": "composer/semver",
@@ -116,6 +116,76 @@
             ],
             "description": "Rail vertical et couleurs de l'entreprise pour SuiteCRM 8.",
             "time": "2026-12-02T21:25:05+00:00"
+        },
+        {
+            "name": "david-grosskost/suitecrm-ext-french-company-fields",
+            "version": "v0.2.3",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/david-grosskost/suitecrm-ext-french-company-fields",
+                "reference": "d225cedf9d3db09c9e654a5677128348e8b3980d"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/david-grosskost/suitecrm-ext-french-company-fields/zipball/d225cedf9d3db09c9e654a5677128348e8b3980d",
+                "reference": "d225cedf9d3db09c9e654a5677128348e8b3980d",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.4"
+            },
+            "require-dev": {
+                "david-grosskost/suitecrm-devkit": "^0.26"
+            },
+            "type": "suitecrm-extension",
+            "autoload-dev": {
+                "psr-4": {
+                    "SuiteCrmExt\\FrenchCompanyFields\\": "legacy/include/french-company-fields/",
+                    "SuiteCrmExt\\FrenchCompanyFields\\Seed\\": "database/seeders/french-company-fields/",
+                    "SuiteCrmExt\\FrenchCompanyFields\\Tests\\": "tests/"
+                }
+            },
+            "license": [
+                "proprietary"
+            ],
+            "description": "Champs des entreprises françaises sur les comptes SuiteCRM : SIRET, code NAF, forme juridique.",
+            "time": "2026-11-25T19:07:10+00:00"
+        },
+        {
+            "name": "david-grosskost/suitecrm-ext-french-company-validation",
+            "version": "v0.1.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/david-grosskost/suitecrm-ext-french-company-validation",
+                "reference": "a882cb4b96f14061425dd87a5a9e4a2ad6f513c9"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/david-grosskost/suitecrm-ext-french-company-validation/zipball/a882cb4b96f14061425dd87a5a9e4a2ad6f513c9",
+                "reference": "a882cb4b96f14061425dd87a5a9e4a2ad6f513c9",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.4"
+            },
+            "require-dev": {
+                "david-grosskost/suitecrm-devkit": "^0.25"
+            },
+            "type": "suitecrm-extension",
+            "autoload-dev": {
+                "classmap": [
+                    "legacy/include/"
+                ],
+                "psr-4": {
+                    "App\\Extension\\FrenchCompanyValidation\\backend\\": "backend/",
+                    "SuiteCrmExt\\FrenchCompanyValidation\\Tests\\": "tests/"
+                }
+            },
+            "license": [
+                "proprietary"
+            ],
+            "description": "Contrôles des entreprises françaises sur les comptes SuiteCRM : SIRET et code NAF (extension de french-company-fields).",
+            "time": "2026-11-13T21:40:38+00:00"
         },
         {
             "name": "david-grosskost/suitecrm-ext-upstream-fixes",
