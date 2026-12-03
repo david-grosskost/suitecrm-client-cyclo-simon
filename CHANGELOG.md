@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.0](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/compare/v0.4.0...v0.5.0) (2026-12-03)
+
+
+### Features
+
+* copy of the production for the support ([#13](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/issues/13)) ([29c85d1](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/commit/29c85d1e7f92662c4f4d648e5c5f9f0e6f526593))
+
 ## [0.4.0](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/compare/v0.3.0...v0.4.0) (2026-12-03)
 
 
