@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/compare/v0.2.2...v0.3.0) (2026-12-03)
+
+
+### Features
+
+* staging of the client and delivery of extension lots ([#9](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/issues/9)) ([1f0ef05](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/commit/1f0ef056d64d2d0d1c2cb019b47e5629cea62efa))
+
 ## [0.2.2](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/compare/v0.2.1...v0.2.2) (2026-12-03)
 
 
