@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.1](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/compare/v0.5.0...v0.5.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** bump david-grosskost/suitecrm-ext-custom-theme from 0.3.2 to 0.3.3 in the minor-and-patch group ([#16](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/issues/16)) ([c725605](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/commit/c72560573c4c944f7a604aef81f0c0c20be78ffa))
+
 ## [0.5.0](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/compare/v0.4.0...v0.5.0) (2026-12-07)
 
 
