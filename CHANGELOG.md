@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/compare/v0.6.0...v0.6.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump david-grosskost/suitecrm-core from 0.31.0 to 0.33.0 in /.docker ([#19](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/issues/19)) ([98193cd](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/commit/98193cd0c95d8daf2670c05cb001be27e279fac7))
+
 ## [0.6.0](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/compare/v0.5.1...v0.6.0) (2026-12-16)
 
 
