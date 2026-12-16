@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.0](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/compare/v0.5.1...v0.6.0) (2026-12-16)
+
+
+### Features
+
+* suitecrm-devkit 0.38 and a weekly scan of the image ([#20](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/issues/20)) ([eba07d6](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/commit/eba07d664df16cab9a1024219b01f3ea268b1d4d))
+
 ## [0.5.1](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/compare/v0.5.0...v0.5.1) (2026-12-07)
 
 
