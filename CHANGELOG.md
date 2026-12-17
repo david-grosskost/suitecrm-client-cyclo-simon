@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.3](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/compare/v0.6.2...v0.6.3) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update suitecrm-devkit to 0.40 ([#25](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/issues/25)) ([32fbbc5](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/commit/32fbbc59a026f9f8638670db9bdc995ff05b06d3))
+* **deps:** update suitecrm-devkit to 0.41 ([#27](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/issues/27)) ([c158217](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/commit/c1582171ba0e4bf2b3eee56c60ef182cc4353dcf))
+
 ## [0.6.2](https://github.com/david-grosskost/suitecrm-client-cyclo-simon/compare/v0.6.1...v0.6.2) (2026-12-16)
 
 
